@@ -25,7 +25,7 @@
 
 ## 🎮 功能概览
 
-MGGTMod 是一款面向 **SPTarkov**（Single Player Tarkov）的通用自定义商人框架，允许用户通过简单的 JSON 配置快速创建自定义商人，而无需编写任何代码。
+MGGTMod 是一款面向 **SPT**（Single Player TKF）的通用自定义商人框架，允许用户通过简单的 JSON 配置快速创建自定义商人，而无需编写任何代码。
 
 ### 🏪 自定义商人
 - **JSON 配置驱动** — 通过 `traderInfo.json` 即可定义商人 ID、名称、描述、位置与货币
@@ -82,7 +82,7 @@ MGGTMod 是一款面向 **SPTarkov**（Single Player Tarkov）的通用自定义
 4. 重启服务器，商人即自动加载
 
 ### 系统要求
-- SPTarkov **4.1.0**
+- SPT **4.1.0**
 - Windows x64
 
 ---
