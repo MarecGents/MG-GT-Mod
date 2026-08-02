@@ -39,8 +39,32 @@ MGGTMod 是一款面向 **SPTarkov**（Single Player Tarkov）的通用自定义
 - **模板数据** — `templates/` 手册、任务条目
 - **战利品配置** — `location/` 地图散落战利品
 
+### 📁 商人配置结构
+在 `traders/` 目录下新建一个商人文件夹（如 `MyTrader/`），包含以下文件：
+
+| 文件 | 必须 | 说明 |
+|------|:----:|------|
+| `traderInfo.json` | ✅ | 商人核心信息（ID、名称、描述、位置、货币、保险/修理/忠诚度等） |
+| 头像文件 (.jpg) | ✅ | 商人头像图片 |
+| `assort.json` | ✅ | 出售商品清单 |
+| `globals.json` | ✅ | 商人 Buff/全局设置 |
+| `items/*.json` | ❌ | 自定义物品定义 |
+| `locales/*.json` | ❌ | 本地化翻译（物品描述、邮件等） |
+| `templates/*.json` | ❌ | 模板数据（手册、任务） |
+| `traderData/*.json` | ❌ | 交易数据（商品清单、任务关联） |
+| `location/*.json` | ❌ | 战利品配置 |
+| `bundles.json` | ❌ | 资源包清单 |
+
 ### 🧪 示例商人
-项目附带完整示例商人 **FlanrecGents**（`traders/FlanrecGents/`），包含商人配置、自定义物品、本地化文本与商品清单，可直接复制作为模板进行修改。
+项目附带完整示例商人 **FlanrecGents**（`traders/FlanrecGents/`），包含：
+
+- 完整商人配置（`traderInfo.json`，含保险、修理、忠诚度等级等完整字段）
+- 自定义物品（`FG-Endurance1` 耐力针、`FG-Zagustin` 止血剂）
+- 本地化文本（中英文物品描述、邮件）
+- 商品清单、任务、手册条目
+- 商人头像
+
+可直接复制该目录作为模板进行修改。
 
 ---
 
@@ -49,7 +73,13 @@ MGGTMod 是一款面向 **SPTarkov**（Single Player Tarkov）的通用自定义
 1. 前往 [Releases](../../releases) 下载最新版本
 2. 将解压后的 `MGGTMod` 文件夹放入 `user/mods/` 目录
 3. 启动游戏服务器，Mod 将自动加载
-4. 在 `user/mods/MGGTMod/traders/` 下添加你的商人配置（可参考示例商人 `FlanrecGents`）
+4. 在 `user/mods/MGGTMod/traders/` 下添加你的商人配置
+
+### 创建自定义商人
+1. 复制 `user/mods/MGGTMod/traders/FlanrecGents/` 目录，重命名为你的商人 ID（如 `MyTrader/`）
+2. 编辑 `traderInfo.json`，修改商人 ID（`_id`）、名称与描述
+3. 替换头像图片，编辑 `assort.json` 设置出售商品
+4. 重启服务器，商人即自动加载
 
 ### 系统要求
 - SPTarkov **4.1.0**
