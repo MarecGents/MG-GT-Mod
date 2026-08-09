@@ -2,7 +2,7 @@
 
 **MG General Trader Mod** — 通用自定义商人框架（独立发布版）
 
-[![SPT Version](https://img.shields.io/badge/SPT-4.1.0-blue)](https://dev.sp-tarkov.com/)
+[![SPT Version](https://img.shields.io/badge/SPT-4.1.2-blue)](https://dev.sp-tarkov.com/)
 [![MGGTMod Version](https://img.shields.io/badge/MGGTMod-v0.4.0-green)]()
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey)](LICENSE)
@@ -82,7 +82,7 @@ MGGTMod 是一款面向 **SPT**（Single Player TKF）的通用自定义商人�
 4. 重启服务器，商人即自动加载
 
 ### 系统要求
-- SPT **4.1.0**
+- SPT **4.1.2**
 - Windows x64
 
 ---
